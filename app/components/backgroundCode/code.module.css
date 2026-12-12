@@ -25,12 +25,18 @@
 	}
 }
 
+@media (max-width: 640px) {
+	.codeWrapper {
+		display: none;
+	}
+}
+
 @keyframes code-parallax {
 	from {
 		transform: translateY(0);
 	}
 
 	to {
-		transform: translateY(6%);
+		transform: translateY(8%);
 	}
 }

@@ -207,6 +207,7 @@ footer nav {
 
 	code {
 		@apply px-4 py-2;
+		overflow-wrap: anywhere;
 	}
 
 	pre code {

@@ -14,13 +14,13 @@ export function EntryHero() {
 					</GlitchText>
 				</hgroup>
 
-				<div className="flex justify-between text-xl gap-2">
+				<div className="flex flex-col items-start gap-4 text-xl sm:flex-row sm:justify-between">
 					<p className="text-gray2 ">
 						{`I like code, design and art. Always looking for new challenges.`}
 					</p>
 
 					<Button
-						className="flex"
+						className="flex shrink-0"
 						color="yellow"
 						as="a"
 						href="mailto:imchris@tuta.io"
